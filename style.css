@@ -1,0 +1,233 @@
+body {
+    background-color: #090020
+
+background-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQDmkKVch66dGI_6uGHCwC5S99KsCWi8wLgQdLvi6M_g&amp;s=10" alt="119,000+ Star Sky Cartoon Stock Photos and Royalty-Free Pictures - iStock"/>
+
+background-repeat: repeat;
+
+color: white;
+font-family: "comic Sans MS","Trebuchet MS", sans-serif;
+font-size: 16px;
+
+cursor: url("images/cursor.png")
+auto;
+
+    margin: 0;
+    padding: 20px;
+}
+
+.main-container {
+    background-color: #10002b;
+
+    max-wdith: 850px;
+
+    margin: auto;
+    padding:25px;
+
+    border: 4px ridge #f0f
+    box-shadow: 0 0 25px #f0f
+                0 0 40px #00ffff;
+        
+    text-align: center;
+
+}
+
+/* headings */
+h1 {
+    color: #0ff
+    font-size: 42px;
+
+    text-shadow: 3px 3px #ff00ff;
+                 5px 5px #0000ff;
+}
+
+h2 { 
+    color: #ffff00;
+    font-size: 28px;
+
+    text-shadow: 2px 2px #ff00ff;
+
+    border-bottom: 2px dashed #0ff
+
+    padding-bottom: 10px;
+
+}
+
+h3 { 
+    color: #00ff99
+}
+
+/* paragraphs */
+P {
+    line-height: 1.7;
+    margin: 15px;
+
+}
+
+/* Rainbow text */ 
+.rainbow [
+    color: #ff66ff
+    font-wieght: bold;
+    font-size: 20px
+
+    text-shadow: 0 0 8px #ff00ff;
+}
+
+/* blinking texts */ 
+.blink {
+    color: #ffff00;
+    font-weight: bold;
+
+    animation:blinking 1s infinite;
+
+}
+
+@keyframes blinking {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* navigation */
+nav {
+    background-color: #280052;
+
+    padding: 15px;
+    margin: 20px 0;
+
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 10px #00ffff;
+
+}
+
+nav a {
+    color: #00ffff
+    font-weight: bold;
+    text-decoration: none;
+    margin: 5px;
+
+}
+
+nav a:hover {
+    coler: #ffff00;
+    text-decoration: underline;
+}
+
+/* links */ 
+a {
+    color: #00ff99;
+    
+}
+
+/* sections */
+section {
+    background-color: #17003d;
+
+    margin: 25px 0;
+    padding: 20px;
+
+    border: 2px ridge #9933ff;
+
+    box-shadow: 0 0 12px #6600cc;
+
+}
+
+/* lists */
+ul {
+    display: inline-block;
+
+    text-align: left;
+
+    line-height: 2;
+    color: #00ffff;
+}
+
+/* images */
+.feature-image {
+    width: 320px;
+    max-width: 90%;
+
+    border: 4px ridge #00ffff;
+
+    margin: 15px;
+
+    box-shadow: 0 0 15px #00ffff;
+
+}
+
+.gif-small {
+    width: 100px;
+    height: 75px;
+
+    object-fit: contain;
+
+    margin: 10px;
+}
+
+/* TABLE */
+table {
+    margin: 20px auto;
+
+    width: 90%
+
+    border-collapse: collapse;
+
+    background-color: #220044;
+}
+
+td, th {
+    border: 2px solid #00ffff;
+
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #330066;
+}
+
+/* horizontal lines */
+hr {
+    border: none;
+
+    border-top: 3px dashed #ff00ff;
+
+    margin: 25px 0;
+}
+
+/* footer */
+footer { 
+    background-color: #260047;
+
+    padding: 20px;
+    margin-top: 25px;
+
+    border: 2px solid #ff00ff;
+}
+
+/* responsive design */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 5px;
+    }
+
+    .main-container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px
+    }
+
+    section {
+        padding: 15px;
+    }
+}
