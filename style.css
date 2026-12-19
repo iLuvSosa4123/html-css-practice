@@ -1,16 +1,12 @@
 body {
-    background-color: #090020
-
-background-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQDmkKVch66dGI_6uGHCwC5S99KsCWi8wLgQdLvi6M_g&amp;s=10" alt="119,000+ Star Sky Cartoon Stock Photos and Royalty-Free Pictures - iStock"/>
-
-    background-repeat: repeat;
+    background-color: #090020;
+    background-image: url("https://file.garden/ZWlUCY4S7Xz2vypS/archived%20backgrounds/colours/blue/blue026.jpg");
 
     color: white;
-    font-family: "comic Sans MS","Trebuchet MS", sans-serif;
+    font-family : "comic Sans MS","Trebuchet MS", sans-serif;
     font-size: 16px;
 
-cursor: url("images/cursor.png")
-auto;
+    cursor: url("https://img.icons8.com/?size=100&id=XXUgbUtKZ-K_&format=png&color=000000");
 
     margin: 0;
     padding: 20px;
@@ -19,13 +15,13 @@ auto;
 .main-container {
     background-color: #10002b;
 
-    max-wdith: 850px;
+    max-width: 850px;
 
     margin: auto;
     padding:25px;
 
-    border: 4px ridge #f0f
-    box-shadow: 0 0 25px #f0f
+    border: 4px ridge #f0f;
+    box-shadow: 0 0 25px #f0f,
                 0 0 40px #00ffff;
         
     text-align: center;
@@ -34,10 +30,10 @@ auto;
 
 /* headings */
 h1 {
-    color: #0ff
+    color: #0ff;
     font-size: 42px;
 
-    text-shadow: 3px 3px #ff00ff;
+    text-shadow: 3px 3px #ff00ff,
                  5px 5px #0000ff;
 }
 
@@ -47,14 +43,14 @@ h2 {
 
     text-shadow: 2px 2px #ff00ff;
 
-    border-bottom: 2px dashed #0ff
+    border-bottom: 2px dashed #0ff;
 
     padding-bottom: 10px;
 
 }
 
 h3 { 
-    color: #00ff99
+    color: #00ff99;
 }
 
 /* paragraphs */
@@ -65,10 +61,10 @@ P {
 }
 
 /* Rainbow text */ 
-.rainbow [
-    color: #ff66ff
-    font-wieght: bold;
-    font-size: 20px
+.rainbow  {
+    color: #ff66ff;
+    font-weight: bold;
+    font-size: 20px;
 
     text-shadow: 0 0 8px #ff00ff;
 }
@@ -78,7 +74,7 @@ P {
     color: #ffff00;
     font-weight: bold;
 
-    animation:blinking 1s infinite;
+    animation: blinking is infinite;
 
 }
 
@@ -101,7 +97,7 @@ nav {
 }
 
 nav a {
-    color: #00ffff
+    color: #00ffff;
     font-weight: bold;
     text-decoration: none;
     margin: 5px;
@@ -168,7 +164,7 @@ ul {
 table {
     margin: 20px auto;
 
-    width: 90%
+    width: 90%;
 
     border-collapse: collapse;
 
@@ -207,7 +203,7 @@ footer {
 /* responsive design */
 @media screen and (max-width: 600px) {
     body {
-        font-size: 5px;
+        font-size: 15px;
     }
 
     .main-container {

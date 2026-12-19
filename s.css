@@ -7,9 +7,7 @@
 /* MAIN PAGE */
 body {
     background-color: #090020;
-
-    /* Repeating tiled star background */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Crect width='90' height='90' fill='%23090020'/%3E%3Ctext x='12' y='25' fill='%23ffffff' font-size='12'%3E%E2%98%85%3C/text%3E%3Ctext x='55' y='65' fill='%2300ffff' font-size='10'%3E%E2%98%86%3C/text%3E%3C/svg%3E");
+    background-image: url("https://file.garden/ZWlUCY4S7Xz2vypS/archived%20backgrounds/colours/purple/purp012.jpg");
 
     background-repeat: repeat;
 
@@ -17,7 +15,7 @@ body {
     font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
     font-size: 16px;
 
-    cursor: url("images/cursor.png"), auto;
+    cursor: url("https://img.icons8.com/?size=100&id=YnYsyyC1wW9U&format=png&color=000000"), auto;
 
     margin: 0;
     padding: 20px;
