@@ -3,11 +3,11 @@ body {
 
 background-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQDmkKVch66dGI_6uGHCwC5S99KsCWi8wLgQdLvi6M_g&amp;s=10" alt="119,000+ Star Sky Cartoon Stock Photos and Royalty-Free Pictures - iStock"/>
 
-background-repeat: repeat;
+    background-repeat: repeat;
 
-color: white;
+    color: white;
 font-family: "comic Sans MS","Trebuchet MS", sans-serif;
-font-size: 16px;
+    font-size: 16px;
 
 cursor: url("images/cursor.png")
 auto;

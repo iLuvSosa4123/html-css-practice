@@ -1,0 +1,248 @@
+
+/* =====================================
+   ALEX'S 90s PERSONAL HOMEPAGE
+   CLASSIC GEOCITIES STYLE!!!
+===================================== */
+
+/* MAIN PAGE */
+body {
+    background-color: #090020;
+
+    /* Repeating tiled star background */
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Crect width='90' height='90' fill='%23090020'/%3E%3Ctext x='12' y='25' fill='%23ffffff' font-size='12'%3E%E2%98%85%3C/text%3E%3Ctext x='55' y='65' fill='%2300ffff' font-size='10'%3E%E2%98%86%3C/text%3E%3C/svg%3E");
+
+    background-repeat: repeat;
+
+    color: white;
+    font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+    font-size: 16px;
+
+    cursor: url("images/cursor.png"), auto;
+
+    margin: 0;
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    background-color: #10002b;
+
+    max-width: 850px;
+
+    margin: auto;
+    padding: 25px;
+
+    border: 4px ridge #ff00ff;
+    box-shadow: 0 0 25px #ff00ff,
+                0 0 40px #00ffff;
+
+    text-align: center;
+}
+
+/* HEADINGS */
+h1 {
+    color: #00ffff;
+    font-size: 42px;
+
+    text-shadow: 3px 3px #ff00ff,
+                 5px 5px #0000ff;
+}
+
+h2 {
+    color: #ffff00;
+    font-size: 28px;
+
+    text-shadow: 2px 2px #ff00ff;
+
+    border-bottom: 2px dashed #00ffff;
+
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #00ff99;
+}
+
+/* PARAGRAPHS */
+p {
+    line-height: 1.7;
+    margin: 15px;
+}
+
+/* RAINBOW TEXT */
+.rainbow {
+    color: #ff66ff;
+    font-weight: bold;
+    font-size: 20px;
+
+    text-shadow: 0 0 8px #ff00ff;
+}
+
+/* BLINKING TEXT */
+.blink {
+    color: #ffff00;
+    font-weight: bold;
+
+    animation: blinking 1s infinite;
+}
+
+@keyframes blinking {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #280052;
+
+    padding: 15px;
+    margin: 20px 0;
+
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+nav a {
+    color: #00ffff;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 5px;
+}
+
+nav a:hover {
+    color: #ffff00;
+    text-decoration: underline;
+}
+
+/* LINKS */
+a {
+    color: #ff66ff;
+}
+
+a:hover {
+    color: #00ff99;
+}
+
+/* SECTIONS */
+section {
+    background-color: #17003d;
+
+    margin: 25px 0;
+    padding: 20px;
+
+    border: 2px ridge #9933ff;
+
+    box-shadow: 0 0 12px #6600cc;
+}
+
+/* LISTS */
+ul {
+    display: inline-block;
+
+    text-align: left;
+
+    line-height: 2;
+    color: #00ffff;
+}
+
+/* IMAGES */
+.feature-image {
+    width: 320px;
+    max-width: 90%;
+
+    border: 4px ridge #00ffff;
+
+    margin: 15px;
+
+    box-shadow: 0 0 15px #00ffff;
+}
+
+.gif-small {
+    width: 100px;
+    height: 75px;
+
+    object-fit: contain;
+
+    margin: 10px;
+}
+
+/* TABLE */
+table {
+    margin: 20px auto;
+
+    width: 90%;
+
+    border-collapse: collapse;
+
+    background-color: #220044;
+}
+
+th {
+    background-color: #6600aa;
+    color: #ffff00;
+}
+
+td, th {
+    border: 2px solid #00ffff;
+
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #330066;
+}
+
+/* HORIZONTAL LINES */
+hr {
+    border: none;
+
+    border-top: 3px dashed #ff00ff;
+
+    margin: 25px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #260047;
+
+    padding: 20px;
+    margin-top: 25px;
+
+    border: 2px solid #ff00ff;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .main-container {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    td, th {
+        padding: 6px;
+    }
+}
