@@ -6,11 +6,7 @@ body {
     font-family : "comic Sans MS","Trebuchet MS", sans-serif;
     font-size: 16px;
 
-    cursor: url("https://img.icons8.com/?size=100&id=XXUgbUtKZ-K_&format=png&color=000000");
-
-    margin: 0;
-    padding: 20px;
-}
+    cursor: url("https://img.icons8.com/?size=100&id=6516&format=png&color=000000");
 
 .main-container {
     background-color: #10002b;
@@ -74,7 +70,7 @@ P {
     color: #ffff00;
     font-weight: bold;
 
-    animation: blinking is infinite;
+    animation: blinking 1s infinite;
 
 }
 
@@ -105,7 +101,7 @@ nav a {
 }
 
 nav a:hover {
-    coler: #ffff00;
+    color: #ffff00;
     text-decoration: underline;
 }
 
@@ -226,4 +222,13 @@ footer {
     section {
         padding: 15px;
     }
+}
+ .featured-image { 
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #8a2be2;
+    border-radius: 10px;
 }
